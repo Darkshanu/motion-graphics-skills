@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motion-graphics-skills"
+version = "0.1.0"
+description = "Open-standard Motion Graphics Agent Skills (SKILL.md) + zero-dependency RK4 Physics, Lottie JSON, Kinetic SVG, GLSL Shader & Storyboard MCP Server."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Darkshanu" }]
+keywords = ["mcp", "agent-skills", "motion-graphics", "lottie", "shaders", "kinetic-typography", "animation", "python"]
+dependencies = []
+
+[project.scripts]
+motion-graphics-skills = "motion_graphics_skills.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
